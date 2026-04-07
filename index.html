@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Images */
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.gallery img:hover {
+    transform: scale(1.05);
+    filter: brightness(80%);
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="gallery">
+    <img src="https://source.unsplash.com/400x300/?nature">
+    <img src="https://source.unsplash.com/400x300/?technology">
+    <img src="https://source.unsplash.com/400x300/?coding">
+    <img src="https://source.unsplash.com/400x300/?mountains">
+    <img src="https://source.unsplash.com/400x300/?city">
+    <img src="https://source.unsplash.com/400x300/?ocean">
+</div>
+
+</body>
+  </html>
